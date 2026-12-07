@@ -1,31 +1,17 @@
-# Agenda do barbeiro (MVP)
+# flutter_application_1
 
-Projeto: Primeira Atividade
-Aplicativo de celular para um barbeiro autônomo organizar sua agenda
-e receber retorno dos clientes sobre o atendimento.
+A new Flutter project.
 
-## Problema
-O barbeiro organiza os atendimentos de forma manual e informal, o que
-causa conflitos de horário, faltas e pouco retorno dos clientes.
+## Getting Started
 
-## O que o MVP faz
-- Cadastro e login (barbeiro e clientes)
-- Cliente filtra a agenda e pede um horário livre
-- Barbeiro confirma ou recusa o pedido e registra o atendimento
-- Cliente envia feedback e o barbeiro responde
+This project is a starting point for a Flutter application.
 
-## Fora do escopo
-Pagamento online, notificações por WhatsApp e chat com mídia.
+A few resources to get you started if this is your first Flutter project:
 
-## Tecnologias
-Flutter (Dart), Supabase (PostgreSQL), Provider, intl.
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-## Status
-Em desenvolvimento.
-
-## Como rodar
-Será documentado conforme o desenvolvimento. As chaves e as
-configurações do Supabase ficam fora do código.
-
-## ODS
-ODS 8: Trabalho decente e crescimento econômico.
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
