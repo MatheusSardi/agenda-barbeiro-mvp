@@ -71,4 +71,4 @@ Mensagens simples de atendimento (requisito desejável, RF08).
 
 ## Evolução fora do escopo inicial
 - Tabela de pagamentos, quando o pagamento online sair do escopo.
-- Tabela de
+- Tabela de avaliações.
